@@ -58,3 +58,18 @@
 .t3-comparison .comparison-outputs{row-gap:36px}
 .comparison-media.comparison-unavailable{background:#f0f2ed;border:0;border-radius:6px;color:#7b867e}
 .comparison-unavailable span{font-size:12px;line-height:1.6;font-style:italic}
+
+.hero .title-sub{margin-bottom:16px}
+.venue{
+ width:fit-content;
+ margin:0 auto;
+ padding:4px 15px;
+ border-radius:999px;
+ background:#e7efe5;
+ color:var(--green);
+ font-size:14px;
+ font-weight:700;
+ letter-spacing:1.2px;
+}
+.venue + .hero-desc{margin-top:20px}
+@media(max-width:480px){.hero h1{font-size:11.5vw}}

@@ -1,7 +1,7 @@
-# ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling
+# [ICLR 2027] ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling
 
 
-
+### 🎉 This work has been accepted to **ICLR 2027**!
 
 <p align="center">
  &nbsp;
@@ -13,6 +13,7 @@
   <a href="https://huggingface.co/datasets/HelenPeng/ExeWorldBench"> 🤗 Dataset</a>
   &nbsp; 
 </p>
+
 
 
 ## Overview
@@ -30,5 +31,10 @@ For questions, please contact: **xg.pengv@gmail.com**
 
 
 ```bibtex
-
+@article{peng2026exeworldbench,
+  title={Exeworldbench: Benchmarking code-based executable 3d world modeling},
+  author={Peng, Xinge and Fang, Zhen and Wang, Ruibing and Lv, Yongxuan and Li, Haodong and Zhang, Guohui and Ma, Xiaoxiao and Lu, Yiting and Chen, Lin and Chen, Zehui and others},
+  journal={arXiv preprint arXiv:2610.15166},
+  year={2026}
+}
 ```
